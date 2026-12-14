@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechWorld - MDY Brother Tech</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #17243a;
+    line-height: 1.6;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #42d6a4;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #102b50, #087e8b);
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: none;
+    background: #42d6a4;
+    color: #102b50;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.service {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 260px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.service h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>MDY Brother Tech</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to MDY Brother Tech</h1>
+    <p>Discover innovative technology solutions for a better future.</p>
+    <button onclick="welcome()">Explore Our Website</button>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        MDY Brother Tech is a technology-focused platform dedicated
+        to providing modern digital solutions and information.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Web Development</h3>
+            <p>Building modern and responsive websites.</p>
+        </div>
+
+        <div class="service">
+            <h3>ICT Support</h3>
+            <p>Providing reliable information technology support.</p>
+        </div>
+
+        <div class="service">
+            <h3>Networking</h3>
+            <p>Connecting people and systems through technology.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@mdybrothertech.example</p>
+    <p>Website hosting demonstration project.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 MDY Brother Tech. All Rights Reserved.</p>
+    <p>Hosted with AWS Amplify</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const exploreButton = document.querySelector(".hero button");
+
+    exploreButton.addEventListener("click", function() {
+        alert("Welcome to MDY Brother Tech! Thank you for visiting.");
+    });
+});
+</script>
+
+</body>
+</html>
