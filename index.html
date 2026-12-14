@@ -4,13 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TechWorld - MDY Brother Tech</title>
+
+<title>MDY Brother Tech | Technology Solutions</title>
+
+<meta name="description" content="MDY Brother Tech provides web development, ICT support, networking and technology solutions.">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -28,16 +35,27 @@ header {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 header h2 {
     color: #42d6a4;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #42d6a4;
 }
 
 .hero {
@@ -65,11 +83,21 @@ nav a {
     font-weight: bold;
     border-radius: 6px;
     cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background: white;
 }
 
 section {
     padding: 60px 8%;
     text-align: center;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
 }
 
 .services {
@@ -86,6 +114,11 @@ section {
     border-radius: 10px;
     width: 260px;
     box-shadow: 0 3px 12px #00000012;
+    transition: transform 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
 }
 
 .service h3 {
@@ -100,6 +133,32 @@ footer {
     padding: 25px;
 }
 
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .service {
+        width: 100%;
+    }
+}
 </style>
 </head>
 
@@ -107,6 +166,7 @@ footer {
 
 <header>
     <h2>MDY Brother Tech</h2>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -115,17 +175,28 @@ footer {
     </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
     <h1>Welcome to MDY Brother Tech</h1>
-    <p>Discover innovative technology solutions for a better future.</p>
-    <button onclick="welcome()">Explore Our Website</button>
+
+    <p>
+        Discover innovative technology solutions
+        for a better future.
+    </p>
+
+    <button type="button" id="exploreButton">
+        Explore Our Website
+    </button>
 </div>
 
 <section id="about">
     <h2>About Us</h2>
+
     <p>
-        MDY Brother Tech is a technology-focused platform dedicated
-        to providing modern digital solutions and information.
+        MDY Brother Tech is a technology-focused company
+        dedicated to providing modern digital solutions,
+        ICT support and technical services.
     </p>
 </section>
 
@@ -136,17 +207,26 @@ footer {
 
         <div class="service">
             <h3>Web Development</h3>
-            <p>Building modern and responsive websites.</p>
+            <p>
+                Building modern and responsive websites
+                for businesses and organizations.
+            </p>
         </div>
 
         <div class="service">
             <h3>ICT Support</h3>
-            <p>Providing reliable information technology support.</p>
+            <p>
+                Providing reliable information technology
+                support and technical solutions.
+            </p>
         </div>
 
         <div class="service">
             <h3>Networking</h3>
-            <p>Connecting people and systems through technology.</p>
+            <p>
+                Connecting people and systems through
+                reliable networking solutions.
+            </p>
         </div>
 
     </div>
@@ -154,22 +234,42 @@ footer {
 
 <section id="contact">
     <h2>Contact Us</h2>
+
     <p>Email: info@mdybrothertech.example</p>
-    <p>Website hosting demonstration project.</p>
+
+    <p>
+        Website hosting demonstration project.
+    </p>
 </section>
 
+</main>
+
 <footer>
-    <p>&copy; 2026 MDY Brother Tech. All Rights Reserved.</p>
+    <p>
+        &copy; 2026 MDY Brother Tech.
+        All Rights Reserved.
+    </p>
+
     <p>Hosted with AWS Amplify</p>
+    <p>Build, Innovate and Deliver</p>
 </footer>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-    const exploreButton = document.querySelector(".hero button");
 
-    exploreButton.addEventListener("click", function() {
-        alert("Welcome to MDY Brother Tech! Thank you for visiting.");
-    });
+    const exploreButton =
+        document.getElementById("exploreButton");
+
+    if (exploreButton) {
+        exploreButton.addEventListener("click", function() {
+
+            alert(
+                "Welcome to MDY Brother Tech! Thank you for visiting."
+            );
+
+        });
+    }
+
 });
 </script>
 
